@@ -362,150 +362,6 @@
 "org_url": "https://tboil.spb.ru/"
 },
 {
-"title": "Keep-Alive от Контура Чемпионат ПО",
-"url": "https://ict2go.ru/events/74834/",
-"date": "12.12.2026",
-"iso": "2026-12-12",
-"time": "10:00",
-"topic": "IT",
-"online": true,
-"net": false,
-"source": "💻 ict2go (ИТ-события)",
-"img": "https://ict2go.ru/uploads/media/events_lid_image/0001/81/thumb_80341_medium.jpg",
-"desc": "12 декабря 2026 г. в 10.00 (мск) стартует KEEP-ALIVE от Контур – онлайн-соревнование для it-инженеров. Организаторы ломают модельный продакшен &...",
-"price": "",
-"org_page": "СКБ Контур",
-"enr": 5,
-"org": "СКБ Контур",
-"org_url": ""
-},
-{
-"title": "Под капотом Авто.ру Митап Разработка приложений , ЭТП и маркетплейсы",
-"url": "https://ict2go.ru/events/74776/",
-"date": "12.12.2026",
-"iso": "2026-12-12",
-"time": "10:00",
-"topic": "IT",
-"online": false,
-"net": false,
-"source": "💻 ict2go (ИТ-события)",
-"img": "https://ict2go.ru/uploads/media/events_lid_image/0001/66/thumb_65395_events_lid_image_big.png",
-"desc": "12 декабря 2026 г. в Санкт-Петербурге пройдет мероприятие «Под капотом Авто.ру». На встрече разберут особенности разработки авторынка &mda...",
-"price": "",
-"org_page": "Т-Банк (ex-Тинькофф Банк)",
-"enr": 5,
-"org": "Т-Банк (ex-Тинькофф Банк)",
-"org_url": ""
-},
-{
-"title": "СкиллАп 5 Форум HR (кадры) , Разработка игр (геймдев) , Образование",
-"url": "https://ict2go.ru/events/74024/",
-"date": "12.12.2026",
-"iso": "2026-12-12",
-"time": "10:00",
-"topic": "IT",
-"online": false,
-"net": false,
-"source": "💻 ict2go (ИТ-события)",
-"img": "https://ict2go.ru/uploads/media/events_lid_image/0001/80/thumb_79719_medium.jpg",
-"desc": "12 декабря 2026 г. в Санкт-Петербурге пройдет «СкиллАп 5» — форум про карьеру в ИТ. В этом году частников ждёт 2 трека: Гей...",
-"price": "",
-"org_page": "АЙСЕК (AIESEC)",
-"enr": 5,
-"org": "АЙСЕК (AIESEC)",
-"org_url": ""
-},
-{
-"title": "HR - создаём будущее вместе. Новые люди, идеи и возможности для 2027 года Встреча HR (кадры) , ИТ в HR",
-"url": "https://ict2go.ru/events/74836/",
-"date": "12.12.2026",
-"iso": "2026-12-12",
-"time": "13:30",
-"topic": "IT",
-"online": false,
-"net": false,
-"source": "💻 ict2go (ИТ-события)",
-"img": "https://ict2go.ru/uploads/media/events_lid_image/0001/81/thumb_80343_medium.png",
-"desc": "Встреча \"HR - создаём будущее вместе. Новые люди, идеи и возможности для 2027 года\" состоится 12 декабря 2026 года в Санкт-Петербурге. На...",
-"price": "",
-"org_page": "HR Education",
-"enr": 5,
-"org": "HR Education",
-"org_url": ""
-},
-{
-"title": "Новогодний ИТ-фестиваль Фестиваль Разработка ПО , Разработка приложений , Искусственный интеллект (ИИ) , Робот",
-"url": "https://ict2go.ru/events/74821/",
-"date": "12.12.2026",
-"iso": "2026-12-12",
-"time": "14:00",
-"topic": "ИИ",
-"online": false,
-"net": false,
-"source": "💻 ict2go (ИТ-события)",
-"img": "https://ict2go.ru/uploads/media/events_lid_image/0001/81/thumb_80325_medium.png",
-"desc": "12 декабря 2026 года в 14:00 (мск) в Санкт-Петербурге состоится новогодний ИТ-фестиваль для детей от Школы программистов. Участники познакомятся с ...",
-"price": "Бесплатно",
-"org_page": "Т-Банк (ex-Тинькофф Банк)",
-"enr": 5,
-"org": "Т-Банк (ex-Тинькофф Банк)",
-"org_url": ""
-},
-{
-"title": "VK Apps&Games Dev Night: код сияния Митап Разработка игр (геймдев)",
-"url": "https://ict2go.ru/events/74841/",
-"date": "12.12.2026",
-"iso": "2026-12-12",
-"time": "17:00",
-"topic": "IT",
-"online": false,
-"net": false,
-"source": "💻 ict2go (ИТ-события)",
-"img": "https://ict2go.ru/uploads/media/events_lid_image/0001/81/thumb_80352_medium.png",
-"desc": "12 декабря 2026 г. в Санкт-Петербурге пройдет митап VK Apps&Games Dev Night. Северное сияние складывается из множества ярких потоков. Так ...",
-"price": "",
-"org_page": "VK (бывш. Mail.Ru Group)",
-"enr": 5,
-"org": "VK (бывш. Mail.Ru Group)",
-"org_url": ""
-},
-{
-"title": "Нейросеть для создания качественной контент-стратегии Мастер-класс Искусственный интеллект (ИИ) , Контент , Не",
-"url": "https://ict2go.ru/events/74827/",
-"date": "12.12.2026",
-"iso": "2026-12-12",
-"time": "17:00",
-"topic": "ИИ",
-"online": false,
-"net": false,
-"source": "💻 ict2go (ИТ-события)",
-"img": "https://ict2go.ru/uploads/media/events_lid_image/0001/81/thumb_80331_medium.png",
-"desc": "Мастер-класс \"Нейросеть для создания качественной контент-стратегии\" состоится 12 декабря 2026 года в Санкт-Петербурге. На мероприятии ра...",
-"price": "",
-"org_page": "Молодёжная Палата Санкт-Петербурга",
-"enr": 5,
-"org": "Молодёжная Палата Санкт-Петербурга",
-"org_url": ""
-},
-{
-"title": "Премия Рунета 2026. Церемония награждения Церемония награждения Медиа , Веб/Онлайн , Инновации , HR (кадры) , ",
-"url": "https://ict2go.ru/events/73734/",
-"date": "12.12.2026",
-"iso": "2026-12-12",
-"time": "18:00",
-"topic": "IT",
-"online": true,
-"net": false,
-"source": "💻 ict2go (ИТ-события)",
-"img": "https://ict2go.ru/uploads/media/events_lid_image/0001/80/thumb_79477_medium.jpg",
-"desc": "15 декабря 2026 года в Москве пройдет церемония награждение Премии Рунета 2026. Тема этого года «Код поколения». Премия объеди...",
-"price": "",
-"org_page": "РАЭК",
-"enr": 5,
-"org": "РАЭК",
-"org_url": ""
-},
-{
 "title": "Лекция о безопасности искусственного интеллекта Лекция ИБ (Информационная безопасность) , Искусственный интелл",
 "url": "https://ict2go.ru/events/74820/",
 "date": "13.12.2026",
@@ -794,6 +650,26 @@
 "org_url": ""
 },
 {
+"title": "От выбора до внедрения: как ИТ-директор Grass решает, какие сервисы подойдут компании",
+"url": "https://ict2go.ru/events/74965/",
+"date": "15.12.2026",
+"iso": "2026-12-15",
+"time": "13:00",
+"topic": "IT",
+"online": true,
+"net": false,
+"source": "💻 ict2go (ИТ-события)",
+"speaker": "Илья Горшунов",
+"org_url_page": "https://ict2go.ru/companies/10526/",
+"img": "https://ict2go.ru/uploads/media/events_lid_image/0001/81/thumb_80441_medium.png",
+"desc": "Вебинар \"От выбора до внедрения: как ИТ-директор Grass решает, какие сервисы подойдут компании\" состоится 15 декабря 2026 года в 13:00 (мск)...",
+"price": "",
+"org_page": "МТС Линк",
+"enr": 5,
+"org": "МТС Линк",
+"org_url": "https://ict2go.ru/companies/10526/"
+},
+{
 "title": "Итоги e-commerce 2026: что ждет рынок в 2027 году Вебинар Электронная коммерция (e-commerce)",
 "url": "https://ict2go.ru/events/74886/",
 "date": "15.12.2026",
@@ -830,7 +706,7 @@
 "org_url": ""
 },
 {
-"title": "High SQL: митап о базах данных 2026",
+"title": "High SQL: митап о базах данных 2026 Митап Разработка ПО , СУБД , Big Data",
 "url": "https://ict2go.ru/events/74955/",
 "date": "15.12.2026",
 "iso": "2026-12-15",
@@ -839,14 +715,13 @@
 "online": false,
 "net": false,
 "source": "💻 ict2go (ИТ-события)",
-"org_url_page": "https://ict2go.ru/companies/424/",
 "img": "https://ict2go.ru/uploads/media/events_lid_image/0001/81/thumb_80433_medium.png",
 "desc": "15 декабря 2026 года в 19:00 (мск) в Санкт-Петербурге и онлайн состоится митап «High SQL: митап о базах данных», организованный командой Ю...",
 "price": "",
 "org_page": "ЮMoney",
 "enr": 5,
 "org": "ЮMoney",
-"org_url": "https://ict2go.ru/companies/424/"
+"org_url": ""
 },
 {
 "title": "Единый семинар 1С Семинар СЭД , HR (кадры) , ЭДО , КЭДО , Налоги и Налогообложение , Решения 1С",
@@ -957,7 +832,7 @@
 "org_url": ""
 },
 {
-"title": "Корпоративный ИИ под контролем IT",
+"title": "Корпоративный ИИ под контролем IT Вебинар Искусственный интеллект (ИИ) , ИТ в бизнесе",
 "url": "https://ict2go.ru/events/74941/",
 "date": "16.12.2026",
 "iso": "2026-12-16",
@@ -966,14 +841,13 @@
 "online": true,
 "net": false,
 "source": "💻 ict2go (ИТ-события)",
-"org_url_page": "https://ict2go.ru/companies/5507/",
 "img": "https://ict2go.ru/uploads/media/events_lid_image/0001/81/thumb_80426_medium.png",
 "desc": "16 декабря 2026 г. в 15.00 (мск) пройдет вебинар «Корпоративный ИИ под контролем IT» — открытое демо E.V.A. для ИТ-руководителей: со...",
 "price": "",
 "org_page": "ZeBrains",
 "enr": 5,
 "org": "ZeBrains",
-"org_url": "https://ict2go.ru/companies/5507/"
+"org_url": ""
 },
 {
 "title": "МСФО в 1С: нестандартные задачи и работающие решения Вебинар ИТ в бизнесе , Налоги и Налогообложение , Решения",
@@ -992,6 +866,25 @@
 "enr": 5,
 "org": "Axenix (ex-Accenture)",
 "org_url": ""
+},
+{
+"title": "ИИ как основа управления ИТ-производством в эпоху технологической революции",
+"url": "https://ict2go.ru/events/74970/",
+"date": "16.12.2026",
+"iso": "2026-12-16",
+"time": "18:30",
+"topic": "ИИ",
+"online": false,
+"net": false,
+"source": "💻 ict2go (ИТ-события)",
+"org_url_page": "https://ict2go.ru/companies/8578/",
+"img": "https://ict2go.ru/uploads/media/events_lid_image/0001/81/thumb_80447_medium.png",
+"desc": "16 декабря 2026 года в 19:00 в Санкт-Петербурге состоится митап «ИИ как основа управления ИТ-производством в эпоху технологической революции&raq...",
+"price": "Бесплатно",
+"org_page": "Единый ЦУПИС",
+"enr": 5,
+"org": "Единый ЦУПИС",
+"org_url": "https://ict2go.ru/companies/8578/"
 },
 {
 "title": "Лидер мнения 2026 Премия Медиа",
@@ -1084,7 +977,7 @@
 "org_url": ""
 },
 {
-"title": "AI-native SDLC. Как снизить затраты на разработку ИТ-систем с помощью ИИ-агентов",
+"title": "AI-native SDLC. Как снизить затраты на разработку ИТ-систем с помощью ИИ-агентов Вебинар Разработка ПО , Искус",
 "url": "https://ict2go.ru/events/74939/",
 "date": "17.12.2026",
 "iso": "2026-12-17",
@@ -1093,14 +986,13 @@
 "online": true,
 "net": false,
 "source": "💻 ict2go (ИТ-события)",
-"org_url_page": "https://ict2go.ru/companies/1263/",
 "img": "https://ict2go.ru/uploads/media/events_lid_image/0001/81/thumb_80424_medium.jpg",
 "desc": "17 декабря 2026 г. в 11.00 (мск) пройдет вебинар «AI-native SDLC. Как снизить затраты на разработку ИТ-систем с помощью ИИ-агентов». Ко...",
 "price": "",
 "org_page": "КОРУС Консалтинг",
 "enr": 5,
 "org": "КОРУС Консалтинг",
-"org_url": "https://ict2go.ru/companies/1263/"
+"org_url": ""
 },
 {
 "title": "ELMA TechTalks’26: Итоги года. ELMA365 Закупки — функционал в действии Вебинар ИТ в бизнесе , Электронные торг",
@@ -1157,7 +1049,26 @@
 "org_url": ""
 },
 {
-"title": "Подводим итоги 2026 года",
+"title": "Один вендор — три системы: как Агат закрывает потребности в связи, записи и оповещении для B2G и B2B клиентов",
+"url": "https://ict2go.ru/events/74964/",
+"date": "17.12.2026",
+"iso": "2026-12-17",
+"time": "11:00",
+"topic": "IT",
+"online": true,
+"net": false,
+"source": "💻 ict2go (ИТ-события)",
+"org_url_page": "https://ict2go.ru/companies/7767/",
+"img": "https://ict2go.ru/uploads/media/events_lid_image/0001/81/thumb_80440_medium.png",
+"desc": "Вебинар \"Один вендор — три системы: как Агат закрывает потребности в связи, записи и оповещении для B2G и B2B клиентов\" состоится 17 д...",
+"price": "",
+"org_page": "Агат-РТ",
+"enr": 5,
+"org": "Агат-РТ",
+"org_url": "https://ict2go.ru/companies/7767/"
+},
+{
+"title": "Подводим итоги 2026 года Конференция Управление бизнесом",
 "url": "https://ict2go.ru/events/74948/",
 "date": "17.12.2026",
 "iso": "2026-12-17",
@@ -1166,14 +1077,13 @@
 "online": true,
 "net": false,
 "source": "💻 ict2go (ИТ-события)",
-"org_url_page": "https://ict2go.ru/companies/9472/",
 "img": "https://ict2go.ru/uploads/media/events_lid_image/0001/81/thumb_80429_medium.png",
 "desc": "Предновогодняя онлайн конференция OKR Академии «Подводим итоги 2026 года» состоится 17 декабря 2026 года. За одну встречу можно услышат...",
 "price": "",
 "org_page": "OKR Академия",
 "enr": 5,
 "org": "OKR Академия",
-"org_url": "https://ict2go.ru/companies/9472/"
+"org_url": ""
 },
 {
 "title": "Digital Q.ERP: консолидация разрозненных бюджетов – план, факт и отклонения в едином окне Вебинар ИТ в банках ",
@@ -1210,6 +1120,25 @@
 "enr": 5,
 "org": "СёрчИнформ (Searchinform)",
 "org_url": ""
+},
+{
+"title": "Мультивендорная ИТ-среда или единая ИТ-экосистема. Что выгоднее?",
+"url": "https://ict2go.ru/events/74966/",
+"date": "17.12.2026",
+"iso": "2026-12-17",
+"time": "16:00",
+"topic": "IT",
+"online": true,
+"net": false,
+"source": "💻 ict2go (ИТ-события)",
+"org_url_page": "https://ict2go.ru/companies/9885/",
+"img": "https://ict2go.ru/uploads/media/events_lid_image/0001/81/thumb_80442_medium.png",
+"desc": "Онлайн-круглый стол \"Мультивендорная ИТ-среда или единая ИТ-экосистема. Что выгоднее?\" состоится 17 декабря 2026 года в 16:00 (мск). Корп...",
+"price": "",
+"org_page": "IT-World",
+"enr": 5,
+"org": "IT-World",
+"org_url": "https://ict2go.ru/companies/9885/"
 },
 {
 "title": "Лидерство в эпоху ИИ: итоги 2026, планы на 2027 Встреча Рынок ИТ (Тенденции ИТ) , Искусственный интеллект (ИИ)",
@@ -1264,6 +1193,25 @@
 "enr": 5,
 "org": "СофтБаланс",
 "org_url": ""
+},
+{
+"title": "Рынок digital и IT в 2027 году: к чему готовиться и как перестроить бизнес",
+"url": "https://ict2go.ru/events/74969/",
+"date": "18.12.2026",
+"iso": "2026-12-18",
+"time": "11:00",
+"topic": "ИИ",
+"online": true,
+"net": false,
+"source": "💻 ict2go (ИТ-события)",
+"org_url_page": "https://ict2go.ru/companies/7350/",
+"img": "https://ict2go.ru/uploads/media/events_lid_image/0001/81/thumb_80446_medium.png",
+"desc": "18 декабря 2026 года в 11:00 (мск) состоится вебинар «Рынок digital и IT в 2027 году: к чему готовиться и как перестроить бизнес», организ...",
+"price": "Бесплатно",
+"org_page": "Roistat",
+"enr": 5,
+"org": "Roistat",
+"org_url": "https://ict2go.ru/companies/7350/"
 },
 {
 "title": "MeetUp. Хроники кибербеза — 2026 Митап ИБ (Информационная безопасность) , Искусственный интеллект (ИИ)",
@@ -1338,7 +1286,7 @@
 "org_url": ""
 },
 {
-"title": "Итоги года как план на 2027: что аналитика подскажет PR и маркетингу",
+"title": "Итоги года как план на 2027: что аналитика подскажет PR и маркетингу Вебинар Маркетинг , PR (ПР)",
 "url": "https://ict2go.ru/events/74945/",
 "date": "22.12.2026",
 "iso": "2026-12-22",
@@ -1347,14 +1295,13 @@
 "online": true,
 "net": false,
 "source": "💻 ict2go (ИТ-события)",
-"org_url_page": "https://ict2go.ru/companies/978/",
 "img": "https://ict2go.ru/uploads/media/events_lid_image/0001/81/thumb_80428_medium.png",
 "desc": "22 декабря в 11:00 (мск) пройдет вебинар «Итоги года как план на 2027: что аналитика подскажет PR и маркетингу». Если годовой отчёт &md...",
 "price": "",
 "org_page": "Brand Analytics",
 "enr": 5,
 "org": "Brand Analytics",
-"org_url": "https://ict2go.ru/companies/978/"
+"org_url": ""
 },
 {
 "title": "КШ ЕУС — система автоматизации предприятий Ростеха на базе 1С:ERP Вебинар ИТ в промышленности , ERP , Решения ",
@@ -1393,7 +1340,7 @@
 "org_url": ""
 },
 {
-"title": "Интеграция без барьеров: как объединить Kafka и RabbitMQ без доработки информационных систем",
+"title": "Интеграция без барьеров: как объединить Kafka и RabbitMQ без доработки информационных систем Вебинар Разработк",
 "url": "https://ict2go.ru/events/74956/",
 "date": "22.12.2026",
 "iso": "2026-12-22",
@@ -1402,14 +1349,13 @@
 "online": true,
 "net": false,
 "source": "💻 ict2go (ИТ-события)",
-"org_url_page": "https://ict2go.ru/companies/600/",
 "img": "https://ict2go.ru/uploads/media/events_lid_image/0001/81/thumb_80434_medium.png",
 "desc": "22 декабря 2026 года в 13:00 (мск) состоится вебинар «Интеграция без барьеров: как объединить Kafka и RabbitMQ без доработки информационных сист...",
 "price": "",
 "org_page": "Диасофт (Diasoft)",
 "enr": 5,
 "org": "Диасофт (Diasoft)",
-"org_url": "https://ict2go.ru/companies/600/"
+"org_url": ""
 },
 {
 "title": "ELMA TechTalks’26: Итоги года. ELMA Cortex Вебинар ИТ в бизнесе",
@@ -1430,7 +1376,7 @@
 "org_url": ""
 },
 {
-"title": "Обзор изменений в трудовом законодательстве в 2027 году",
+"title": "Обзор изменений в трудовом законодательстве в 2027 году Вебинар HR (кадры)",
 "url": "https://ict2go.ru/events/74952/",
 "date": "23.12.2026",
 "iso": "2026-12-23",
@@ -1439,15 +1385,13 @@
 "online": true,
 "net": false,
 "source": "💻 ict2go (ИТ-события)",
-"speaker": "Демешко Марина",
-"org_url_page": "https://ict2go.ru/companies/10536/",
 "img": "https://ict2go.ru/uploads/media/events_lid_image/0001/81/thumb_80431_medium.jpg",
 "desc": "23 декабря 2026 г. в 16:00 (мск) пройдет практический вебинар, посвящённый ключевым изменениям трудового законодательства, которые вступают в силу в 2...",
 "price": "Бесплатно",
 "org_page": "Русская Школа Управления",
 "enr": 5,
 "org": "Русская Школа Управления",
-"org_url": "https://ict2go.ru/companies/10536/"
+"org_url": ""
 },
 {
 "title": "Тренд-репорт 2027: что новый год принесёт брендам? Вебинар Медиа , Маркетинг , Искусственный интеллект (ИИ)",
@@ -1466,6 +1410,25 @@
 "enr": 5,
 "org": "Crop media",
 "org_url": ""
+},
+{
+"title": "SPM Meetup #131",
+"url": "https://ict2go.ru/events/74967/",
+"date": "24.12.2026",
+"iso": "2026-12-24",
+"time": "19:00",
+"topic": "IT",
+"online": false,
+"net": false,
+"source": "💻 ict2go (ИТ-события)",
+"org_url_page": "https://ict2go.ru/companies/8510/",
+"img": "https://ict2go.ru/uploads/media/events_lid_image/0001/81/thumb_80444_medium.jpg",
+"desc": "Предновогодняя встреча Петербургского клуба менеджеров проектов в IT состоится 24 декабря 2026 года. Тема: Как руководителю развивать личный бренд ...",
+"price": "Бесплатно",
+"org_page": "SPB SPM Club (Software Project Managers Club)",
+"enr": 5,
+"org": "SPB SPM Club (Software Project Managers Club)",
+"org_url": "https://ict2go.ru/companies/8510/"
 },
 {
 "title": "Я знаю | Технологии Премия Цифровизация , ИБ (Информационная безопасность) , ИТ в образовании (EdTEch) , ИТ в ",
@@ -1918,7 +1881,7 @@
 "org_url": ""
 },
 {
-"title": "TROK 2.2: бесконечный S3 и новая арифметика хранения",
+"title": "IT-Информационные технологии TROK 2.2: бесконечный S3 и новая арифметика хранения 15.12.2026 Вт 15.12.2026 Вт ",
 "url": "https://all-events.ru/events/trok-2-2-beskonechnyy-s3-i-novaya-arifmetika-khraneniya/",
 "date": "15.12.2026",
 "iso": "2026-12-15",
@@ -1927,7 +1890,6 @@
 "online": true,
 "net": false,
 "source": "📅 all-events (деловые события)",
-"speaker": "Надежда Самкова",
 "img": "https://all-events.ru/upload/iblock/34d/k47wqnmuajj27tocex7b890i6a6khxzu.png",
 "desc": "«Группа Астра» продолжает развивать TROK – программно определяемое хранилище с блочным, файловым и объектным доступом. Приглашаем вас на вебинар, посвященный выходу нового релиза. TROK 2.2: бесконечный S3 и новая арифметика хранения Да, , программа, спикеры, стоимость участия. Подробности на All-Events.ru!",
 "price": "Бесплатно",
@@ -1937,7 +1899,7 @@
 "org_url": ""
 },
 {
-"title": "Лидеры о главном: чем запомнится 2026 год на рынке жилья",
+"title": "Круглый стол Строительство Лидеры о главном: чем запомнится 2026 год на рынке жилья 15.12.2026 Вт 15.12.2026 В",
 "url": "https://all-events.ru/events/lidery-o-glavnom-chem-zapomnitsya-2026-god-na-rynke-zhilya/",
 "date": "15.12.2026",
 "iso": "2026-12-15",
@@ -1955,7 +1917,7 @@
 "org_url": ""
 },
 {
-"title": "«Возможности для кратного роста B2B-компаний»",
+"title": "15 декабря 2026 «Возможности для кратного роста B2B-компаний» не указан Онлайн-трансляция не определено Онлайн",
 "url": "https://all-events.ru/events/vozmozhnosti_dlya_kratnogo_rosta_b2b_kompaniy__2/",
 "date": "15 декабря 2026",
 "iso": "2026-12-15",
@@ -1964,7 +1926,6 @@
 "online": true,
 "net": false,
 "source": "📅 all-events (деловые события)",
-"speaker": "Маргарита Палиева",
 "img": "https://all-events.ru/upload/iblock/6b1/fmpbedkm2pgabnx570rema92zo20ud3m.png",
 "desc": "Приглашаем на бесплатную онлайн-встречу бизнес-клуба ПРОБИЗНЕС 15 декабря в 17:00. 4 доклада о найме, продажах, ИИ-аутриче и ребрендинге для собственников и руководителей B2B-компаний. «Возможности для кратного роста B2B-компаний» Да, 17:00, программа, спикеры, стоимость участия. Подробности на All-Events.ru!",
 "price": "Бесплатно",
@@ -1974,7 +1935,7 @@
 "org_url": ""
 },
 {
-"title": "Как выжать из ITSM-системы максимум",
+"title": "15 декабря 2026 Как выжать из ITSM-системы максимум не указан Онлайн-трансляция не определено Онлайн-трансляци",
 "url": "https://all-events.ru/events/kak-vyzhat-iz-itsm-sistemy-maksimum/",
 "date": "15 декабря 2026",
 "iso": "2026-12-15",
@@ -1983,7 +1944,6 @@
 "online": true,
 "net": false,
 "source": "📅 all-events (деловые события)",
-"speaker": "Надежда Самкова",
 "img": "https://all-events.ru/upload/iblock/d6f/cl2mgbj9r34dsae1n7lid0j8in6q4tqj.png",
 "desc": "15 декабря 2026 г. в 11:00 (МСК) компания «Деснол» — российский разработчик и интегратор ITSM/ESM-решения 1С:ITILIUM — проведет вебинар «Как выжать из ITSM-системы максимум». О том, как выбрать ITSM-систему и что необходимо учитывать еще до старта проекта автоматизации, расскажут Сергей Можаров, заместитель технического директора компании «КВАЗАР», и Илья Голов, руководитель службы поддержки и экс",
 "price": "Бесплатно",
