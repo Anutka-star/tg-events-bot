@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25",
+"updated": "2026-12-26",
 "events": [
 {
 "title": "«Основные изменения таможенного законодательства и правоприменительной практики в 2026, тренды 2027 года» 21 Я",
@@ -308,42 +308,6 @@
 "org_url": "https://tboil.spb.ru/"
 },
 {
-"title": "Я знаю | Технологии Премия Цифровизация , ИБ (Информационная безопасность) , ИТ в образовании (EdTEch) , ИТ в ",
-"url": "https://ict2go.ru/events/72337/",
-"date": "25.12.2026",
-"iso": "2026-12-25",
-"time": "10:00",
-"topic": "IT",
-"online": true,
-"net": false,
-"source": "💻 ict2go (ИТ-события)",
-"img": "https://ict2go.ru/uploads/media/events_lid_image/0001/79/thumb_78168_medium.jpg",
-"desc": "Премия медиагруппы «Комсомольская правда» «Я знаю | Технологии» — проект для компаний, объединений и стартапов, которые ...",
-"price": "",
-"org_page": "Комсомольская правда",
-"enr": 5,
-"org": "Комсомольская правда",
-"org_url": ""
-},
-{
-"title": "Кофе и Код. Android-разработка Митап Разработка приложений",
-"url": "https://ict2go.ru/events/75127/",
-"date": "26.12.2026",
-"iso": "2026-12-26",
-"time": "12:00",
-"topic": "IT",
-"online": false,
-"net": false,
-"source": "💻 ict2go (ИТ-события)",
-"img": "https://ict2go.ru/uploads/media/events_lid_image/0001/81/thumb_80584_medium.jpg",
-"desc": "26 декабря 2026 г. в Санкт-Петербурге пройдет встреча сообщества разработчиков и IT-специалистов «Кофе и Код» по треку «Android-разр...",
-"price": "",
-"org_page": "Coffee&Code",
-"enr": 5,
-"org": "Coffee&Code",
-"org_url": ""
-},
-{
 "title": "Маркетинг без Telegram и YouTube: где брать трафик, лиды и продажи в 2027 Конференция Маркетинг , Интернет-мар",
 "url": "https://ict2go.ru/events/75263/",
 "date": "29.12.2026",
@@ -578,7 +542,7 @@
 "org_url": ""
 },
 {
-"title": "The Critical Role of Telcos in Defence",
+"title": "The Critical Role of Telcos in Defence Вебинар Телеком , 5G , ИБ (Информационная безопасность) , Сетевые техно",
 "url": "https://ict2go.ru/events/75281/",
 "date": "04.02.2027",
 "iso": "2027-02-04",
@@ -587,14 +551,13 @@
 "online": true,
 "net": false,
 "source": "💻 ict2go (ИТ-события)",
-"org_url_page": "https://ict2go.ru/companies/2069/",
 "img": "https://ict2go.ru/uploads/media/events_lid_image/0001/81/thumb_80708_medium.png",
 "desc": "4 февраля 2027 года состоится онлайн-вебинар «Ключевая роль операторов связи в обороне» (The critical role of telcos in defence). Организа...",
 "price": "",
 "org_page": "Mobile Europe",
 "enr": 5,
 "org": "Mobile Europe",
-"org_url": "https://ict2go.ru/companies/2069/"
+"org_url": ""
 },
 {
 "title": "Nedra 4.0 Конгресс Цифровизация , Инновации , Интернет вещей (IoT) , Безопасность , Машинное обучение , Искусс",
@@ -957,7 +920,7 @@
 "org_url": ""
 },
 {
-"title": "Системы управления проектами 2027",
+"title": "Системы управления проектами 2027 Конференция Автоматизация (бизнес-приложения) , Big Data , ИТ в бизнесе , Им",
 "url": "https://ict2go.ru/events/75004/",
 "date": "25.03.2027",
 "iso": "2027-03-25",
@@ -966,45 +929,45 @@
 "online": true,
 "net": false,
 "source": "💻 ict2go (ИТ-события)",
-"org_url_page": "https://ict2go.ru/companies/216/",
 "img": "https://ict2go.ru/uploads/media/events_lid_image/0001/81/thumb_80481_medium.png",
 "desc": "25 марта 2027 года CNews проводит конференцию \"Системы управления проектами 2027\". Российский рынок систем управления проектами продолжае...",
 "price": "",
 "org_page": "CNews Conferences /CNC/",
 "enr": 5,
 "org": "CNews Conferences /CNC/",
-"org_url": "https://ict2go.ru/companies/216/"
+"org_url": ""
 },
 {
-"title": "Продвижение продукта Штраф за каждый пост. Что делать с рекламой в Telegram и YouTube до 31 декабря 25.12.2026",
-"url": "https://all-events.ru/events/shtraf_za_kazhdyy_post_chto_delat_s_reklamoy_v_telegram_i_youtube_do_31_dekabrya/",
-"date": "25.12.2026",
-"iso": "2026-12-25",
-"time": "12:00",
-"topic": "Бизнес",
+"title": "Workspace Digital Awards 2027. Прием заявок",
+"url": "https://ict2go.ru/events/72495/",
+"date": "26.03.2027",
+"iso": "2027-03-26",
+"time": "08:00",
+"topic": "IT",
 "online": true,
 "net": false,
-"source": "📅 all-events (деловые события)",
-"img": "https://all-events.ru/upload/iblock/6ec/ifz1wz146aw91w1szw93btzaheobwd0u.png",
-"desc": "С 1 января 2027 реклама в Telegram и YouTube запрещена. За каждое размещение — штраф до 500 000 ₽. Переходный период кончается 31 декабря — у вас неделя, чтобы перестроиться без потерь. Штраф за каждый пост. Что делать с рекламой в Telegram и YouTube до 31 декабря Да, 12:00, программа, спикеры, стоимость участия. Подробности на All-Events.ru!",
-"price": "3 500 ₽",
-"org_page": "",
+"source": "💻 ict2go (ИТ-события)",
+"org_url_page": "https://ict2go.ru/companies/9016/",
+"img": "https://ict2go.ru/uploads/media/events_lid_image/0001/79/thumb_78311_medium.png",
+"desc": "Со 2 сентября 2026 года по 27 марта 2027 года продлится приём заявок на премию Workspace Digital Awards 2027. Премия Workspace Digital Awards ...",
+"price": "",
+"org_page": "Workspace",
 "enr": 5,
 "org": "",
 "org_url": ""
 },
 {
-"title": "Интернет-семинар Инвестиции Экономика новых реальностей и возможностей БРИКС, ЕАЭС, РФ, ШОС 25.12.2026 Пт 25.1",
-"url": "https://all-events.ru/events/ekonomika_novykh_realnostey_i_vozmozhnostey_briks_eaes_rf_shos/",
-"date": "25.12.2026",
-"iso": "2026-12-25",
-"time": "15:00",
-"topic": "Бизнес",
+"title": "Маркетинг без Telegram и YouTube: где брать трафик, лиды и продажи в 2027",
+"url": "https://all-events.ru/events/marketing-bez-telegram-i-youtube-gde-brat-trafik-lidy-i-prodazhi-v-2027/",
+"date": "29.12.2026",
+"iso": "2026-12-29",
+"time": "14:00",
+"topic": "IT",
 "online": true,
 "net": false,
 "source": "📅 all-events (деловые события)",
-"img": "https://all-events.ru/upload/iblock/485/9f8rtalnkm9yttiznpkh9i65evr31h3w.png",
-"desc": "Техническое регулирование технологического лидерства инновационного предпринимательства Экономика новых реальностей и возможностей БРИКС, ЕАЭС, РФ, ШОС Да, 15:00, программа, спикеры, стоимость участия. Подробности на All-Events.ru!",
+"img": "https://all-events.ru/upload/iblock/159/y9an3ksptlobdr2vxnk8gu6okqsk4og4.png",
+"desc": "29 декабря 2026 года в 14:00 (мск) состоится онлайн-конференция «Маркетинг без Telegram и YouTube: где брать трафик, лиды и продажи в 2027». Эксперты Vitamin.tools, МТС Ads, KIT Global и Kokoc Group обсудят перераспределение рекламных бюджетов, альтернативные источники трафика и способы сохранения потока заявок и продаж в условиях изменения рынка. Маркетинг без Telegram и YouTube: где брать трафик",
 "price": "Бесплатно",
 "org_page": "",
 "enr": 5,
@@ -1048,7 +1011,26 @@
 "org_url": ""
 },
 {
-"title": "Стратегия с опорой на цифры",
+"title": "Сочетать несочетаемое: инструменты эффективной PR-стратегии на 2027 год",
+"url": "https://all-events.ru/events/sochetat-nesochetaemoe-instrumenty-effektivnoy-pr-strategii-na-2027-god/",
+"date": "14.01.2027",
+"iso": "2027-01-14",
+"time": "14:00",
+"topic": "Бизнес",
+"online": true,
+"net": false,
+"source": "📅 all-events (деловые события)",
+"speaker": "Юрий Нестеренко",
+"img": "https://all-events.ru/upload/iblock/629/m58spy9wrx2c44imk1kd07atqc053txf.png",
+"desc": "Приглашаем на вебинар «Сочетать несочетаемое: инструменты эффективной PR-стратегии на 2027 год» Информация будет полезна для PR-специалистов и маркетологов, коммуникационных и PR-агентств, предпринимателей и руководителей среднего и малого бизнеса. Сочетать несочетаемое: инструменты эффективной PR-стратегии на 2027 год Да, , программа, спикеры, стоимость участия. Подробности на All-Events.ru!",
+"price": "Бесплатно",
+"org_page": "",
+"enr": 5,
+"org": "",
+"org_url": ""
+},
+{
+"title": "14 января 2027 Стратегия с опорой на цифры не указан Онлайн-трансляция не определено Онлайн-трансляция Как смо",
 "url": "https://all-events.ru/events/strategiya-s-oporoy-na-tsifry/",
 "date": "14 января 2027",
 "iso": "2027-01-14",
@@ -1066,7 +1048,7 @@
 "org_url": ""
 },
 {
-"title": "ДОХОДНАЯ НЕДВИЖИМОСТЬ. АКТУАЛЬНЫЕ СТРАТЕГИИ В 2027 ГОДУ",
+"title": "15 января 2027 ДОХОДНАЯ НЕДВИЖИМОСТЬ. АКТУАЛЬНЫЕ СТРАТЕГИИ В 2027 ГОДУ не указан Онлайн-трансляция не определе",
 "url": "https://all-events.ru/events/dokhodnaya-nedvizhimost-aktualnye-strategii-v-2027-godu/",
 "date": "15 января 2027",
 "iso": "2027-01-15",
@@ -1075,7 +1057,6 @@
 "online": true,
 "net": false,
 "source": "📅 all-events (деловые события)",
-"speaker": "Андрей Соколов",
 "img": "https://all-events.ru/upload/iblock/80a/bi9l7730uh3bz4wdu56zn5tr3yeu0229.png",
 "desc": "Приглашаем 15 января на онлайн-конференцию для инвесторов, брокеров и экспертов в сфере недвижимости, которые в поисках эффективных инструментов для распределения капитала ДОХОДНАЯ НЕДВИЖИМОСТЬ. АКТУАЛЬНЫЕ СТРАТЕГИИ В 2027 ГОДУ Да, 17:00, программа, спикеры, стоимость участия. Подробности на All-Events.ru!",
 "price": "Бесплатно",
@@ -1103,7 +1084,7 @@
 "org_url": ""
 },
 {
-"title": "Налоговый контроль в 2027 году: всё по-новому",
+"title": "Налоги Налоговый контроль в 2027 году: всё по-новому 20.01.2027 Ср 20.01.2027 Ср Вебинар Онлайн-трансляция Нал",
 "url": "https://all-events.ru/events/nalogovyy-kontrol-v-2027-godu-vsye-po-novomu/",
 "date": "20.01.2027",
 "iso": "2027-01-20",
@@ -1112,7 +1093,6 @@
 "online": true,
 "net": false,
 "source": "📅 all-events (деловые события)",
-"speaker": "Марина Климова",
 "img": "https://all-events.ru/upload/iblock/250/hll4kev18662h7b5yt1rwjxsb3gotd0k.jpg",
 "desc": "Налоговый контроль в 2027 году: всё по-новому Спикер: Марина Климова — налоговый консультант, преподаватель ИПБ России, Палаты налоговых консультантов, опыт консультирования более 20 лет, автор более 30 книг и более 200 публикаций, включённых в различные правовые базы, автор материалов для «Базы знаний» компании «Такском», к. э. н. Налоговый контроль в 2027 году: всё по-новому Да, , программа, спи",
 "price": "Бесплатно",
@@ -1122,7 +1102,7 @@
 "org_url": ""
 },
 {
-"title": "AI Security Awareness",
+"title": "20 января 2027 AI Security Awareness не указан Онлайн-трансляция не определено Онлайн-трансляция Искусственный",
 "url": "https://all-events.ru/events/ai-security-awareness/",
 "date": "20 января 2027",
 "iso": "2027-01-20",
@@ -1140,7 +1120,7 @@
 "org_url": ""
 },
 {
-"title": "От мегаполисов до курортов: куда движется рынок апартаментов после 2026 года",
+"title": "Круглый стол Недвижимость От мегаполисов до курортов: куда движется рынок апартаментов после 2026 года 21.01.2",
 "url": "https://all-events.ru/events/ot-megapolisov-do-kurortov-kuda-dvizhetsya-rynok-apartamentov-posle-2026-goda/",
 "date": "21.01.2027",
 "iso": "2027-01-21",
@@ -1158,7 +1138,7 @@
 "org_url": ""
 },
 {
-"title": "Строить нельзя подождать: как девелоперы будут запускать новые проекты в 2027 году",
+"title": "Круглый стол Строительство Строить нельзя подождать: как девелоперы будут запускать новые проекты в 2027 году ",
 "url": "https://all-events.ru/events/stroit-nelzya-podozhdat-kak-developery-budut-zapuskat-novye-proekty-v-2027-godu/",
 "date": "22.01.2027",
 "iso": "2027-01-22",
